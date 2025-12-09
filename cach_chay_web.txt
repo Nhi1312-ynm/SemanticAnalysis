@@ -1,5 +1,5 @@
 1. Vào terminal (Ctrl + `)
 2. Chạy lệnh: python run_all.py
-3. Sau khi chạy xong thì cũng terminal đó tiếp tục gõ : python -m streamlit run app.py
+3. Sau khi chạy xong thì cũng terminal đó tiếp tục gõ :cd web_demo rồi mới tới python -m streamlit run app.py
 4. Khi nó hiện "Email: ..." thì nhấn Enter để bỏ qua
 5. Web sẽ hiện lên, hãy nhập văn bản tiếng anh, nếu muốn nhanh thì có thể chọn 3 ví dụ sẵn trên ô.
