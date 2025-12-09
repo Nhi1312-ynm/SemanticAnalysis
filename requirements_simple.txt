@@ -1,0 +1,24 @@
+# Core libraries - cài đơn giản, tránh xung đột phiên bản
+numpy
+pandas
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# Deep Learning
+tensorflow
+
+# NLP
+nltk
+
+# Jupyter (chỉ cần thiết yếu)
+jupyter
+ipykernel
+
+# Utilities
+tqdm
+
+# Web demo (chỉ cần khi chạy web)
+streamlit
